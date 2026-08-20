@@ -1,0 +1,1564 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+
+    <meta
+        name="viewport"
+        content="width=device-width, initial-scale=1.0"
+    >
+
+    <meta
+        name="description"
+        content="NOVA Modern Living — a minimalist e-commerce portfolio project."
+    >
+
+    <title>NOVA | Modern Living</title>
+
+    <!-- CSS -->
+    <link
+        rel="stylesheet"
+        href="assets/css/style.css"
+    >
+</head>
+
+
+<body>
+
+    <!-- =====================================================
+         HEADER
+    ====================================================== -->
+    <header class="site-header">
+
+        <nav class="navbar">
+
+            <a
+                href="#home"
+                class="logo"
+                aria-label="NOVA Home"
+            >
+                <img
+                    src="assets/images/logo.png"
+                    alt="NOVA Modern Living"
+                >
+            </a>
+
+
+            <button
+                class="mobile-menu-button"
+                id="mobileMenuButton"
+                aria-label="Open navigation"
+                type="button"
+            >
+                ☰
+            </button>
+
+
+            <ul
+                class="menu"
+                id="mainMenu"
+            >
+
+                <li>
+                    <a href="#home">
+                        Home
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#shop">
+                        Shop
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#categories">
+                        Categories
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#new-arrivals">
+                        New Arrivals
+                    </a>
+                </li>
+
+                <li>
+                    <a href="#about">
+                        About
+                    </a>
+                </li>
+
+            </ul>
+
+
+            <div class="nav-actions">
+
+                <button
+                    class="nav-icon"
+                    id="searchButton"
+                    aria-label="Search products"
+                    type="button"
+                >
+                    Search
+                </button>
+
+
+                <button
+                    class="nav-icon"
+                    id="wishlistButton"
+                    aria-label="Open wishlist"
+                    type="button"
+                >
+                    ♡
+
+                    <span
+                        class="nav-count"
+                        id="wishlistCount"
+                    >
+                        0
+                    </span>
+                </button>
+
+
+                <button
+                    class="nav-icon"
+                    id="cartButton"
+                    aria-label="Open shopping bag"
+                    type="button"
+                >
+                    Bag
+
+                    <span
+                        class="nav-count"
+                        id="cartCount"
+                    >
+                        0
+                    </span>
+                </button>
+
+            </div>
+
+        </nav>
+
+    </header>
+
+
+    <!-- =====================================================
+         SEARCH PANEL
+    ====================================================== -->
+    <div
+        class="search-panel"
+        id="searchPanel"
+    >
+
+        <div class="search-panel-inner">
+
+            <label
+                for="globalSearch"
+                class="search-label"
+            >
+                Search NOVA
+            </label>
+
+
+            <div class="search-input-row">
+
+                <input
+                    type="search"
+                    id="globalSearch"
+                    placeholder="Search chairs, lighting, decor..."
+                    autocomplete="off"
+                >
+
+                <button
+                    id="searchClose"
+                    class="search-close"
+                    aria-label="Close search"
+                    type="button"
+                >
+                    ×
+                </button>
+
+            </div>
+
+        </div>
+
+    </div>
+
+
+    <!-- =====================================================
+         MAIN
+    ====================================================== -->
+    <main>
+
+
+        <!-- =================================================
+             HERO
+        ================================================== -->
+        <section
+            class="hero"
+            id="home"
+        >
+
+            <img
+                class="hero-background"
+                src="assets/images/hero-nova.png"
+                alt="Minimal modern living interior"
+            >
+
+            <div class="hero-shade"></div>
+
+
+            <div class="hero-content">
+
+                <p class="hero-label">
+                    Timeless Essentials
+                </p>
+
+
+                <h1>
+                    Better Spaces.
+                    <span>
+                        A Brighter You.
+                    </span>
+                </h1>
+
+
+                <p class="hero-description">
+                    Discover thoughtfully designed pieces for a calm,
+                    modern and beautifully considered everyday life.
+                </p>
+
+
+                <a
+                    href="#shop"
+                    class="hero-button"
+                >
+                    Shop Now
+                    <span>→</span>
+                </a>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             BENEFITS
+        ================================================== -->
+        <section class="benefits">
+
+            <article class="benefit-item">
+
+                <span class="benefit-number">
+                    01
+                </span>
+
+                <div>
+                    <h3>Free Shipping</h3>
+                    <p>On orders over $500</p>
+                </div>
+
+            </article>
+
+
+            <article class="benefit-item">
+
+                <span class="benefit-number">
+                    02
+                </span>
+
+                <div>
+                    <h3>Secure Checkout</h3>
+                    <p>Safe payment simulation</p>
+                </div>
+
+            </article>
+
+
+            <article class="benefit-item">
+
+                <span class="benefit-number">
+                    03
+                </span>
+
+                <div>
+                    <h3>Easy Returns</h3>
+                    <p>14-day demo return policy</p>
+                </div>
+
+            </article>
+
+
+            <article class="benefit-item">
+
+                <span class="benefit-number">
+                    04
+                </span>
+
+                <div>
+                    <h3>Customer Support</h3>
+                    <p>We're here to help</p>
+                </div>
+
+            </article>
+
+        </section>
+
+
+        <!-- =================================================
+             CATEGORIES
+        ================================================== -->
+        <section
+            class="categories"
+            id="categories"
+        >
+
+            <div class="section-heading">
+
+                <div>
+
+                    <p class="section-label">
+                        Curated for your home
+                    </p>
+
+                    <h2>
+                        Shop by Category
+                    </h2>
+
+                </div>
+
+
+                <a
+                    href="#shop"
+                    class="view-all"
+                >
+                    View All
+                    <span>→</span>
+                </a>
+
+            </div>
+
+
+            <div class="category-grid">
+
+
+                <!-- LIVING -->
+                <button
+                    class="category-card"
+                    data-category="Living"
+                    type="button"
+                >
+
+                    <div class="category-image">
+
+                        <img
+                            src="assets/images/category-living.png"
+                            alt="Modern living room"
+                        >
+
+                    </div>
+
+
+                    <div class="category-info">
+
+                        <div>
+                            <span>01</span>
+                            <h3>Living</h3>
+                        </div>
+
+                        <span class="category-arrow">
+                            →
+                        </span>
+
+                    </div>
+
+                </button>
+
+
+                <!-- DINING -->
+                <button
+                    class="category-card"
+                    data-category="Dining"
+                    type="button"
+                >
+
+                    <div class="category-image">
+
+                        <img
+                            src="assets/images/category-dining.png"
+                            alt="Modern dining room"
+                        >
+
+                    </div>
+
+
+                    <div class="category-info">
+
+                        <div>
+                            <span>02</span>
+                            <h3>Dining</h3>
+                        </div>
+
+                        <span class="category-arrow">
+                            →
+                        </span>
+
+                    </div>
+
+                </button>
+
+
+                <!-- DECOR -->
+                <button
+                    class="category-card"
+                    data-category="Decor"
+                    type="button"
+                >
+
+                    <div class="category-image">
+
+                        <img
+                            src="assets/images/category-decor.png"
+                            alt="Minimal home decor"
+                        >
+
+                    </div>
+
+
+                    <div class="category-info">
+
+                        <div>
+                            <span>03</span>
+                            <h3>Decor</h3>
+                        </div>
+
+                        <span class="category-arrow">
+                            →
+                        </span>
+
+                    </div>
+
+                </button>
+
+
+                <!-- LIGHTING -->
+                <button
+                    class="category-card"
+                    data-category="Lighting"
+                    type="button"
+                >
+
+                    <div class="category-image">
+
+                        <img
+                            src="assets/images/category-lighting.png"
+                            alt="Designer lighting"
+                        >
+
+                    </div>
+
+
+                    <div class="category-info">
+
+                        <div>
+                            <span>04</span>
+                            <h3>Lighting</h3>
+                        </div>
+
+                        <span class="category-arrow">
+                            →
+                        </span>
+
+                    </div>
+
+                </button>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             SHOP / NEW ARRIVALS
+        ================================================== -->
+        <section
+            class="products-section"
+            id="shop"
+        >
+
+            <div
+                class="section-heading"
+                id="new-arrivals"
+            >
+
+                <div>
+
+                    <p class="section-label">
+                        Freshly Curated
+                    </p>
+
+                    <h2>
+                        New Arrivals
+                    </h2>
+
+                </div>
+
+
+                <p
+                    class="product-results"
+                    id="productResults"
+                >
+                    9 products
+                </p>
+
+            </div>
+
+
+            <!-- =============================================
+                 FILTER + SORT
+            ============================================== -->
+            <div class="shop-toolbar">
+
+
+                <div
+                    class="filter-buttons"
+                    id="filterButtons"
+                >
+
+                    <button
+                        class="filter-button active"
+                        data-category="All"
+                        type="button"
+                    >
+                        All
+                    </button>
+
+
+                    <button
+                        class="filter-button"
+                        data-category="Living"
+                        type="button"
+                    >
+                        Living
+                    </button>
+
+
+                    <button
+                        class="filter-button"
+                        data-category="Dining"
+                        type="button"
+                    >
+                        Dining
+                    </button>
+
+
+                    <button
+                        class="filter-button"
+                        data-category="Decor"
+                        type="button"
+                    >
+                        Decor
+                    </button>
+
+
+                    <button
+                        class="filter-button"
+                        data-category="Lighting"
+                        type="button"
+                    >
+                        Lighting
+                    </button>
+
+                </div>
+
+
+                <select
+                    id="sortProducts"
+                    class="sort-select"
+                    aria-label="Sort products"
+                >
+
+                    <option value="default">
+                        Featured
+                    </option>
+
+                    <option value="low-high">
+                        Price: Low to High
+                    </option>
+
+                    <option value="high-low">
+                        Price: High to Low
+                    </option>
+
+                    <option value="name">
+                        Name: A-Z
+                    </option>
+
+                </select>
+
+            </div>
+
+
+            <!-- PRODUCTS CREATED BY JAVASCRIPT -->
+            <div
+                class="products-grid"
+                id="productsGrid"
+            >
+            </div>
+
+
+            <!-- NO SEARCH RESULTS -->
+            <div
+                class="no-results"
+                id="noResults"
+            >
+
+                <h3>
+                    No products found.
+                </h3>
+
+                <p>
+                    Try another search or category.
+                </p>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             ABOUT
+        ================================================== -->
+        <section
+            class="about"
+            id="about"
+        >
+
+            <div class="about-inner">
+
+
+                <div class="about-number">
+                    01
+                </div>
+
+
+                <div class="about-copy">
+
+                    <p class="section-label">
+                        The NOVA Philosophy
+                    </p>
+
+
+                    <h2>
+                        Designed for calmer,
+                        <span>
+                            better living.
+                        </span>
+                    </h2>
+
+
+                    <p>
+                        NOVA is a fictional modern-living brand created
+                        as a front-end e-commerce portfolio project.
+                        The experience focuses on thoughtful products,
+                        natural materials, considered spaces and a
+                        calm digital shopping experience.
+                    </p>
+
+
+                    <p>
+                        Every product, price, business detail and
+                        transaction shown on this website is
+                        demonstration content.
+                    </p>
+
+                </div>
+
+
+                <div class="about-values">
+
+                    <div>
+                        <strong>01</strong>
+                        <span>Timeless Design</span>
+                    </div>
+
+                    <div>
+                        <strong>02</strong>
+                        <span>Natural Materials</span>
+                    </div>
+
+                    <div>
+                        <strong>03</strong>
+                        <span>Intentional Living</span>
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =================================================
+             NEWSLETTER
+        ================================================== -->
+        <section class="newsletter">
+
+            <div class="newsletter-inner">
+
+
+                <div>
+
+                    <p class="section-label">
+                        Stay Inspired
+                    </p>
+
+
+                    <h2>
+                        A quieter inbox.
+                        <span>
+                            Better ideas.
+                        </span>
+                    </h2>
+
+
+                    <p>
+                        Join NOVA for product inspiration,
+                        new collections and thoughtful interiors.
+                    </p>
+
+                </div>
+
+
+                <form
+                    class="newsletter-form"
+                    id="newsletterForm"
+                >
+
+                    <input
+                        type="email"
+                        id="newsletterEmail"
+                        placeholder="Your email address"
+                        required
+                    >
+
+
+                    <button type="submit">
+                        Subscribe
+                    </button>
+
+
+                    <p
+                        class="newsletter-message"
+                        id="newsletterMessage"
+                    >
+                    </p>
+
+                </form>
+
+            </div>
+
+        </section>
+
+    </main>
+
+
+    <!-- =====================================================
+         FOOTER
+    ====================================================== -->
+    <footer class="site-footer">
+
+        <div class="footer-main">
+
+
+            <div class="footer-brand">
+
+                <img
+                    src="assets/images/logo.png"
+                    alt="NOVA Modern Living"
+                >
+
+                <p>
+                    Thoughtful objects for modern everyday life.
+                </p>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Shop
+                </h3>
+
+                <a href="#shop">
+                    All Products
+                </a>
+
+                <a href="#categories">
+                    Categories
+                </a>
+
+                <a href="#new-arrivals">
+                    New Arrivals
+                </a>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Company
+                </h3>
+
+                <a href="#about">
+                    About NOVA
+                </a>
+
+                <button
+                    id="adminButton"
+                    class="footer-button"
+                    type="button"
+                >
+                    Admin Demo
+                </button>
+
+            </div>
+
+
+            <div class="footer-column">
+
+                <h3>
+                    Portfolio Demo
+                </h3>
+
+                <p>
+                    Front-end e-commerce concept.
+                </p>
+
+                <p>
+                    No real payments are processed.
+                </p>
+
+            </div>
+
+        </div>
+
+
+        <div class="footer-bottom">
+
+            <p>
+                © 2026 NOVA Modern Living.
+            </p>
+
+            <p>
+                Portfolio &amp; educational project.
+            </p>
+
+        </div>
+
+    </footer>
+
+
+    <!-- =====================================================
+         PAGE OVERLAY
+    ====================================================== -->
+    <div
+        class="page-overlay"
+        id="pageOverlay"
+    >
+    </div>
+
+
+    <!-- =====================================================
+         CART DRAWER
+    ====================================================== -->
+    <aside
+        class="side-drawer"
+        id="cartDrawer"
+        aria-label="Shopping bag"
+    >
+
+        <div class="drawer-header">
+
+            <div>
+
+                <p class="drawer-label">
+                    Your Selection
+                </p>
+
+                <h2>
+                    Shopping Bag
+                </h2>
+
+            </div>
+
+
+            <button
+                class="drawer-close"
+                id="cartClose"
+                aria-label="Close cart"
+                type="button"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            class="drawer-items"
+            id="cartItems"
+        >
+        </div>
+
+
+        <div
+            class="empty-state"
+            id="cartEmpty"
+        >
+
+            <h3>
+                Your bag is empty.
+            </h3>
+
+            <p>
+                Add something beautiful to your space.
+            </p>
+
+            <button
+                id="continueShopping"
+                type="button"
+            >
+                Continue Shopping
+            </button>
+
+        </div>
+
+
+        <div
+            class="cart-footer"
+            id="cartFooter"
+        >
+
+            <div class="cart-total-row">
+
+                <span>
+                    Subtotal
+                </span>
+
+                <strong id="cartTotal">
+                    $0
+                </strong>
+
+            </div>
+
+
+            <p class="cart-note">
+                Shipping and taxes are calculated at checkout.
+            </p>
+
+
+            <button
+                class="primary-full-button"
+                id="checkoutButton"
+                type="button"
+            >
+                Proceed to Checkout
+            </button>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         WISHLIST DRAWER
+    ====================================================== -->
+    <aside
+        class="side-drawer"
+        id="wishlistDrawer"
+        aria-label="Wishlist"
+    >
+
+        <div class="drawer-header">
+
+            <div>
+
+                <p class="drawer-label">
+                    Saved Pieces
+                </p>
+
+                <h2>
+                    Wishlist
+                </h2>
+
+            </div>
+
+
+            <button
+                class="drawer-close"
+                id="wishlistClose"
+                aria-label="Close wishlist"
+                type="button"
+            >
+                ×
+            </button>
+
+        </div>
+
+
+        <div
+            class="drawer-items"
+            id="wishlistItems"
+        >
+        </div>
+
+
+        <div
+            class="empty-state"
+            id="wishlistEmpty"
+        >
+
+            <h3>
+                No saved pieces yet.
+            </h3>
+
+            <p>
+                Tap the heart on a product you love.
+            </p>
+
+        </div>
+
+    </aside>
+
+
+    <!-- =====================================================
+         PRODUCT QUICK VIEW
+    ====================================================== -->
+    <section
+        class="modal"
+        id="productModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-card product-modal-card">
+
+            <button
+                class="modal-close"
+                data-close-modal="productModal"
+                aria-label="Close product"
+                type="button"
+            >
+                ×
+            </button>
+
+
+            <div
+                class="quick-view"
+                id="quickViewContent"
+            >
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         CHECKOUT MODAL
+    ====================================================== -->
+    <section
+        class="modal"
+        id="checkoutModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-card checkout-modal-card">
+
+            <button
+                class="modal-close"
+                data-close-modal="checkoutModal"
+                aria-label="Close checkout"
+                type="button"
+            >
+                ×
+            </button>
+
+
+            <!-- CHECKOUT VIEW -->
+            <div
+                class="checkout-view"
+                id="checkoutView"
+            >
+
+
+                <!-- CHECKOUT FORM -->
+                <div class="checkout-form-side">
+
+                    <p class="section-label">
+                        Demo Checkout
+                    </p>
+
+
+                    <h2>
+                        Complete your order
+                    </h2>
+
+
+                    <form id="checkoutForm">
+
+
+                        <div class="form-row">
+
+
+                            <div class="form-group">
+
+                                <label for="checkoutName">
+                                    Full Name
+                                </label>
+
+                                <input
+                                    id="checkoutName"
+                                    type="text"
+                                    placeholder="Your name"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="checkoutEmail">
+                                    Email
+                                </label>
+
+                                <input
+                                    id="checkoutEmail"
+                                    type="email"
+                                    placeholder="you@example.com"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="checkoutAddress">
+                                Shipping Address
+                            </label>
+
+                            <input
+                                id="checkoutAddress"
+                                type="text"
+                                placeholder="123 Example Street"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-row">
+
+
+                            <div class="form-group">
+
+                                <label for="checkoutCity">
+                                    City
+                                </label>
+
+                                <input
+                                    id="checkoutCity"
+                                    type="text"
+                                    placeholder="Vancouver"
+                                    required
+                                >
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="checkoutPostal">
+                                    Postal / ZIP
+                                </label>
+
+                                <input
+                                    id="checkoutPostal"
+                                    type="text"
+                                    placeholder="A1A 1A1"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <!-- PAYMENT SIMULATION -->
+                        <fieldset class="payment-options">
+
+                            <legend>
+                                Payment Simulation
+                            </legend>
+
+
+                            <label class="payment-option">
+
+                                <input
+                                    type="radio"
+                                    name="payment"
+                                    value="card-demo"
+                                    checked
+                                >
+
+                                <span>
+                                    Demo Card Payment
+                                </span>
+
+                            </label>
+
+
+                            <label class="payment-option">
+
+                                <input
+                                    type="radio"
+                                    name="payment"
+                                    value="wallet-demo"
+                                >
+
+                                <span>
+                                    Digital Wallet Demo
+                                </span>
+
+                            </label>
+
+                        </fieldset>
+
+
+                        <div class="demo-payment-notice">
+
+                            <strong>
+                                Portfolio simulation
+                            </strong>
+
+                            <p>
+                                No real card number or financial
+                                information is requested or processed.
+                            </p>
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="primary-full-button"
+                        >
+                            Place Demo Order
+                        </button>
+
+                    </form>
+
+                </div>
+
+
+                <!-- ORDER SUMMARY -->
+                <aside class="checkout-summary">
+
+                    <p class="section-label">
+                        Order Summary
+                    </p>
+
+
+                    <div
+                        id="checkoutItems"
+                        class="checkout-items"
+                    >
+                    </div>
+
+
+                    <div class="summary-line">
+
+                        <span>
+                            Subtotal
+                        </span>
+
+                        <span id="checkoutSubtotal">
+                            $0
+                        </span>
+
+                    </div>
+
+
+                    <div class="summary-line">
+
+                        <span>
+                            Shipping
+                        </span>
+
+                        <span id="checkoutShipping">
+                            $0
+                        </span>
+
+                    </div>
+
+
+                    <div class="summary-line summary-total">
+
+                        <strong>
+                            Total
+                        </strong>
+
+                        <strong id="checkoutTotal">
+                            $0
+                        </strong>
+
+                    </div>
+
+                </aside>
+
+            </div>
+
+
+            <!-- ORDER SUCCESS -->
+            <div
+                class="order-success"
+                id="orderSuccess"
+            >
+
+                <span class="success-mark">
+                    ✓
+                </span>
+
+
+                <p class="section-label">
+                    Order Confirmed
+                </p>
+
+
+                <h2>
+                    Thank you for shopping NOVA.
+                </h2>
+
+
+                <p>
+                    Your demo order has been successfully created.
+                    No payment was processed.
+                </p>
+
+
+                <p
+                    class="order-number"
+                    id="orderNumber"
+                >
+                </p>
+
+
+                <button
+                    class="primary-button"
+                    id="finishOrderButton"
+                    type="button"
+                >
+                    Continue Shopping
+                </button>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         ADMIN DEMO MODAL
+    ====================================================== -->
+    <section
+        class="modal"
+        id="adminModal"
+        aria-hidden="true"
+    >
+
+        <div class="modal-card admin-modal-card">
+
+            <button
+                class="modal-close"
+                data-close-modal="adminModal"
+                aria-label="Close admin"
+                type="button"
+            >
+                ×
+            </button>
+
+
+            <div class="admin-layout">
+
+
+                <!-- ADD PRODUCT -->
+                <div>
+
+                    <p class="section-label">
+                        Front-end Demo
+                    </p>
+
+
+                    <h2>
+                        Product Admin
+                    </h2>
+
+
+                    <p class="admin-description">
+                        Products added here are stored only in this
+                        browser using localStorage.
+                    </p>
+
+
+                    <form id="adminForm">
+
+
+                        <div class="form-group">
+
+                            <label for="adminName">
+                                Product Name
+                            </label>
+
+                            <input
+                                id="adminName"
+                                type="text"
+                                required
+                            >
+
+                        </div>
+
+
+                        <div class="form-row">
+
+
+                            <div class="form-group">
+
+                                <label for="adminCategory">
+                                    Category
+                                </label>
+
+                                <select
+                                    id="adminCategory"
+                                    required
+                                >
+
+                                    <option value="Living">
+                                        Living
+                                    </option>
+
+                                    <option value="Dining">
+                                        Dining
+                                    </option>
+
+                                    <option value="Decor">
+                                        Decor
+                                    </option>
+
+                                    <option value="Lighting">
+                                        Lighting
+                                    </option>
+
+                                </select>
+
+                            </div>
+
+
+                            <div class="form-group">
+
+                                <label for="adminPrice">
+                                    Price
+                                </label>
+
+                                <input
+                                    id="adminPrice"
+                                    type="number"
+                                    min="1"
+                                    required
+                                >
+
+                            </div>
+
+                        </div>
+
+
+                        <div class="form-group">
+
+                            <label for="adminImage">
+                                Image Path
+                            </label>
+
+                            <input
+                                id="adminImage"
+                                type="text"
+                                placeholder="assets/images/example.png"
+                                required
+                            >
+
+                        </div>
+
+
+                        <button
+                            type="submit"
+                            class="primary-full-button"
+                        >
+                            Add Demo Product
+                        </button>
+
+                    </form>
+
+
+                    <button
+                        id="resetCatalogButton"
+                        class="secondary-full-button"
+                        type="button"
+                    >
+                        Reset Catalog
+                    </button>
+
+                </div>
+
+
+                <!-- CURRENT PRODUCTS -->
+                <div>
+
+                    <p class="section-label">
+                        Current Catalog
+                    </p>
+
+
+                    <div
+                        class="admin-products"
+                        id="adminProducts"
+                    >
+                    </div>
+
+                </div>
+
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- =====================================================
+         JAVASCRIPT
+         IMPORTANT:
+         JavaScript code itself does NOT go here.
+         Only this link goes here.
+    ====================================================== -->
+    <script src="assets/js/script.js"></script>
+
+</body>
+
+</html>

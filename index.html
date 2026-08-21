@@ -11,12 +11,11 @@
 
     <meta
         name="description"
-        content="NOVA Modern Living — a minimalist e-commerce portfolio project."
+        content="Mozhgan — Front-End Developer portfolio showcasing responsive websites and interactive front-end projects."
     >
 
-    <title>NOVA | Modern Living</title>
+    <title>Mozhgan | Front-End Developer</title>
 
-    <!-- CSS -->
     <link
         rel="stylesheet"
         href="assets/css/style.css"
@@ -26,674 +25,874 @@
 
 <body>
 
-    <!-- =====================================================
+    <!-- =========================================
          HEADER
-    ====================================================== -->
-    <header class="site-header">
+    ========================================== -->
 
-        <nav class="navbar">
+    <header class="header">
+
+        <div class="container nav-container">
 
             <a
                 href="#home"
                 class="logo"
-                aria-label="NOVA Home"
             >
-                <img
-                    src="assets/images/logo.png"
-                    alt="NOVA Modern Living"
-                >
+                MOZHGAN<span>.</span>
+            </a>
+
+
+            <nav
+                class="nav"
+                id="mainNav"
+            >
+
+                <a href="#home">
+                    Home
+                </a>
+
+                <a href="#projects">
+                    Projects
+                </a>
+
+                <a href="#skills">
+                    Skills
+                </a>
+
+                <a href="#services">
+                    Services
+                </a>
+
+                <a href="#about">
+                    About
+                </a>
+
+                <a href="#contact">
+                    Contact
+                </a>
+
+            </nav>
+
+
+            <a
+                href="#contact"
+                class="nav-contact"
+            >
+                Let's Talk
             </a>
 
 
             <button
-                class="mobile-menu-button"
-                id="mobileMenuButton"
-                aria-label="Open navigation"
+                class="menu-button"
+                id="menuButton"
                 type="button"
+                aria-label="Open navigation"
+                aria-expanded="false"
             >
-                ☰
+
+                <span></span>
+                <span></span>
+                <span></span>
+
             </button>
 
-
-            <ul
-                class="menu"
-                id="mainMenu"
-            >
-
-                <li>
-                    <a href="#home">
-                        Home
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#shop">
-                        Shop
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#categories">
-                        Categories
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#new-arrivals">
-                        New Arrivals
-                    </a>
-                </li>
-
-                <li>
-                    <a href="#about">
-                        About
-                    </a>
-                </li>
-
-            </ul>
-
-
-            <div class="nav-actions">
-
-                <button
-                    class="nav-icon"
-                    id="searchButton"
-                    aria-label="Search products"
-                    type="button"
-                >
-                    Search
-                </button>
-
-
-                <button
-                    class="nav-icon"
-                    id="wishlistButton"
-                    aria-label="Open wishlist"
-                    type="button"
-                >
-                    ♡
-
-                    <span
-                        class="nav-count"
-                        id="wishlistCount"
-                    >
-                        0
-                    </span>
-                </button>
-
-
-                <button
-                    class="nav-icon"
-                    id="cartButton"
-                    aria-label="Open shopping bag"
-                    type="button"
-                >
-                    Bag
-
-                    <span
-                        class="nav-count"
-                        id="cartCount"
-                    >
-                        0
-                    </span>
-                </button>
-
-            </div>
-
-        </nav>
+        </div>
 
     </header>
 
 
-    <!-- =====================================================
-         SEARCH PANEL
-    ====================================================== -->
-    <div
-        class="search-panel"
-        id="searchPanel"
-    >
-
-        <div class="search-panel-inner">
-
-            <label
-                for="globalSearch"
-                class="search-label"
-            >
-                Search NOVA
-            </label>
-
-
-            <div class="search-input-row">
-
-                <input
-                    type="search"
-                    id="globalSearch"
-                    placeholder="Search chairs, lighting, decor..."
-                    autocomplete="off"
-                >
-
-                <button
-                    id="searchClose"
-                    class="search-close"
-                    aria-label="Close search"
-                    type="button"
-                >
-                    ×
-                </button>
-
-            </div>
-
-        </div>
-
-    </div>
-
-
-    <!-- =====================================================
-         MAIN
-    ====================================================== -->
     <main>
 
 
-        <!-- =================================================
+        <!-- =========================================
              HERO
-        ================================================== -->
+        ========================================== -->
+
         <section
             class="hero"
             id="home"
         >
 
-            <img
-                class="hero-background"
-                src="assets/images/hero-nova.png"
-                alt="Minimal modern living interior"
-            >
-
-            <div class="hero-shade"></div>
+            <div class="container hero-container">
 
 
-            <div class="hero-content">
+                <div class="hero-content">
 
-                <p class="hero-label">
-                    Timeless Essentials
-                </p>
-
-
-                <h1>
-                    Better Spaces.
-                    <span>
-                        A Brighter You.
-                    </span>
-                </h1>
-
-
-                <p class="hero-description">
-                    Discover thoughtfully designed pieces for a calm,
-                    modern and beautifully considered everyday life.
-                </p>
-
-
-                <a
-                    href="#shop"
-                    class="hero-button"
-                >
-                    Shop Now
-                    <span>→</span>
-                </a>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
-             BENEFITS
-        ================================================== -->
-        <section class="benefits">
-
-            <article class="benefit-item">
-
-                <span class="benefit-number">
-                    01
-                </span>
-
-                <div>
-                    <h3>Free Shipping</h3>
-                    <p>On orders over $500</p>
-                </div>
-
-            </article>
-
-
-            <article class="benefit-item">
-
-                <span class="benefit-number">
-                    02
-                </span>
-
-                <div>
-                    <h3>Secure Checkout</h3>
-                    <p>Safe payment simulation</p>
-                </div>
-
-            </article>
-
-
-            <article class="benefit-item">
-
-                <span class="benefit-number">
-                    03
-                </span>
-
-                <div>
-                    <h3>Easy Returns</h3>
-                    <p>14-day demo return policy</p>
-                </div>
-
-            </article>
-
-
-            <article class="benefit-item">
-
-                <span class="benefit-number">
-                    04
-                </span>
-
-                <div>
-                    <h3>Customer Support</h3>
-                    <p>We're here to help</p>
-                </div>
-
-            </article>
-
-        </section>
-
-
-        <!-- =================================================
-             CATEGORIES
-        ================================================== -->
-        <section
-            class="categories"
-            id="categories"
-        >
-
-            <div class="section-heading">
-
-                <div>
-
-                    <p class="section-label">
-                        Curated for your home
+                    <p class="eyebrow">
+                        Front-End Developer
                     </p>
 
-                    <h2>
-                        Shop by Category
-                    </h2>
 
-                </div>
-
-
-                <a
-                    href="#shop"
-                    class="view-all"
-                >
-                    View All
-                    <span>→</span>
-                </a>
-
-            </div>
-
-
-            <div class="category-grid">
-
-
-                <!-- LIVING -->
-                <button
-                    class="category-card"
-                    data-category="Living"
-                    type="button"
-                >
-
-                    <div class="category-image">
-
-                        <img
-                            src="assets/images/category-living.png"
-                            alt="Modern living room"
-                        >
-
-                    </div>
-
-
-                    <div class="category-info">
-
-                        <div>
-                            <span>01</span>
-                            <h3>Living</h3>
-                        </div>
-
-                        <span class="category-arrow">
-                            →
+                    <h1>
+                        Building clean,
+                        responsive
+                        <span>
+                            digital experiences.
                         </span>
-
-                    </div>
-
-                </button>
+                    </h1>
 
 
-                <!-- DINING -->
-                <button
-                    class="category-card"
-                    data-category="Dining"
-                    type="button"
-                >
-
-                    <div class="category-image">
-
-                        <img
-                            src="assets/images/category-dining.png"
-                            alt="Modern dining room"
-                        >
-
-                    </div>
-
-
-                    <div class="category-info">
-
-                        <div>
-                            <span>02</span>
-                            <h3>Dining</h3>
-                        </div>
-
-                        <span class="category-arrow">
-                            →
-                        </span>
-
-                    </div>
-
-                </button>
-
-
-                <!-- DECOR -->
-                <button
-                    class="category-card"
-                    data-category="Decor"
-                    type="button"
-                >
-
-                    <div class="category-image">
-
-                        <img
-                            src="assets/images/category-decor.png"
-                            alt="Minimal home decor"
-                        >
-
-                    </div>
-
-
-                    <div class="category-info">
-
-                        <div>
-                            <span>03</span>
-                            <h3>Decor</h3>
-                        </div>
-
-                        <span class="category-arrow">
-                            →
-                        </span>
-
-                    </div>
-
-                </button>
-
-
-                <!-- LIGHTING -->
-                <button
-                    class="category-card"
-                    data-category="Lighting"
-                    type="button"
-                >
-
-                    <div class="category-image">
-
-                        <img
-                            src="assets/images/category-lighting.png"
-                            alt="Designer lighting"
-                        >
-
-                    </div>
-
-
-                    <div class="category-info">
-
-                        <div>
-                            <span>04</span>
-                            <h3>Lighting</h3>
-                        </div>
-
-                        <span class="category-arrow">
-                            →
-                        </span>
-
-                    </div>
-
-                </button>
-
-            </div>
-
-        </section>
-
-
-        <!-- =================================================
-             SHOP / NEW ARRIVALS
-        ================================================== -->
-        <section
-            class="products-section"
-            id="shop"
-        >
-
-            <div
-                class="section-heading"
-                id="new-arrivals"
-            >
-
-                <div>
-
-                    <p class="section-label">
-                        Freshly Curated
+                    <p class="hero-text">
+                        Hi, I'm Mozhgan. I create modern,
+                        user-focused websites with HTML,
+                        CSS and JavaScript.
                     </p>
 
-                    <h2>
-                        New Arrivals
-                    </h2>
+
+                    <div class="hero-actions">
+
+                        <a
+                            href="#projects"
+                            class="button button-dark"
+                        >
+                            View My Work
+                            <span>↗</span>
+                        </a>
+
+
+                        <a
+                            href="#contact"
+                            class="button button-light"
+                        >
+                            Contact Me
+                        </a>
+
+                    </div>
+
+
+                    <div class="hero-tech">
+
+                        <span>HTML</span>
+                        <span>CSS</span>
+                        <span>JavaScript</span>
+                        <span>Responsive Design</span>
+                        <span>Git</span>
+                        <span>GitHub</span>
+
+                    </div>
 
                 </div>
 
 
-                <p
-                    class="product-results"
-                    id="productResults"
-                >
-                    9 products
-                </p>
+                <aside class="hero-panel">
 
-            </div>
+                    <div class="availability">
 
+                        <span class="status-dot"></span>
 
-            <!-- =============================================
-                 FILTER + SORT
-            ============================================== -->
-            <div class="shop-toolbar">
+                        Open to opportunities
+
+                    </div>
 
 
-                <div
-                    class="filter-buttons"
-                    id="filterButtons"
-                >
+                    <div class="hero-panel-content">
 
-                    <button
-                        class="filter-button active"
-                        data-category="All"
-                        type="button"
-                    >
-                        All
-                    </button>
+                        <p>
+                            Focused on
+                        </p>
 
 
-                    <button
-                        class="filter-button"
-                        data-category="Living"
-                        type="button"
-                    >
-                        Living
-                    </button>
+                        <h2>
+                            Creating thoughtful
+                            websites with clarity
+                            and purpose.
+                        </h2>
 
 
-                    <button
-                        class="filter-button"
-                        data-category="Dining"
-                        type="button"
-                    >
-                        Dining
-                    </button>
+                        <div class="hero-panel-line"></div>
 
 
-                    <button
-                        class="filter-button"
-                        data-category="Decor"
-                        type="button"
-                    >
-                        Decor
-                    </button>
+                        <div class="hero-stats">
+
+                            <div>
+
+                                <strong>
+                                    04
+                                </strong>
+
+                                <span>
+                                    Completed Projects
+                                </span>
+
+                            </div>
 
 
-                    <button
-                        class="filter-button"
-                        data-category="Lighting"
-                        type="button"
-                    >
-                        Lighting
-                    </button>
+                            <div>
 
-                </div>
+                                <strong>
+                                    01
+                                </strong>
 
+                                <span>
+                                    Portfolio in Progress
+                                </span>
 
-                <select
-                    id="sortProducts"
-                    class="sort-select"
-                    aria-label="Sort products"
-                >
+                            </div>
 
-                    <option value="default">
-                        Featured
-                    </option>
+                        </div>
 
-                    <option value="low-high">
-                        Price: Low to High
-                    </option>
+                    </div>
 
-                    <option value="high-low">
-                        Price: High to Low
-                    </option>
-
-                    <option value="name">
-                        Name: A-Z
-                    </option>
-
-                </select>
-
-            </div>
-
-
-            <!-- PRODUCTS CREATED BY JAVASCRIPT -->
-            <div
-                class="products-grid"
-                id="productsGrid"
-            >
-            </div>
-
-
-            <!-- NO SEARCH RESULTS -->
-            <div
-                class="no-results"
-                id="noResults"
-            >
-
-                <h3>
-                    No products found.
-                </h3>
-
-                <p>
-                    Try another search or category.
-                </p>
+                </aside>
 
             </div>
 
         </section>
 
 
-        <!-- =================================================
+        <!-- =========================================
+             PROJECTS
+        ========================================== -->
+
+        <section
+            class="section projects"
+            id="projects"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            Selected Work
+                        </p>
+
+
+                        <h2>
+                            Real projects.
+                            Different industries.
+                        </h2>
+
+                    </div>
+
+
+                    <p>
+                        A selection of responsive front-end
+                        projects created with a focus on
+                        usability, design and interaction.
+                    </p>
+
+                </div>
+
+
+                <!-- NOVA FEATURED -->
+
+                <article class="project-featured">
+
+                    <div class="project-featured-image">
+
+                        <img
+                            src="assets/images/project-nova.png"
+                            alt="NOVA Modern Living e-commerce website"
+                        >
+
+                    </div>
+
+
+                    <div class="project-featured-info">
+
+
+                        <div class="project-meta">
+
+                            <span>
+                                01
+                            </span>
+
+                            <span>
+                                E-commerce
+                            </span>
+
+                        </div>
+
+
+                        <h3>
+                            NOVA — Modern Living
+                        </h3>
+
+
+                        <p>
+                            A minimalist furniture e-commerce
+                            experience with product search,
+                            filtering, wishlist, shopping cart,
+                            LocalStorage and simulated checkout.
+                        </p>
+
+
+                        <div class="project-tags">
+
+                            <span>HTML</span>
+                            <span>CSS</span>
+                            <span>JavaScript</span>
+                            <span>LocalStorage</span>
+
+                        </div>
+
+
+                        <div class="project-links">
+
+                            <a
+                                href="https://mozhgan-dev.github.io/nova-store/"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                Live Demo ↗
+                            </a>
+
+
+                            <a
+                                href="https://github.com/mozhgan-dev/nova-store"
+                                target="_blank"
+                                rel="noopener noreferrer"
+                            >
+                                GitHub ↗
+                            </a>
+
+                        </div>
+
+                    </div>
+
+                </article>
+
+
+                <!-- SECONDARY PROJECTS -->
+
+                <div class="project-grid">
+
+
+                    <!-- DUBAI -->
+
+                    <article class="project-card">
+
+                        <a
+                            href="https://github.com/mozhgan-dev/dubai-prime-estates"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-image"
+                        >
+
+                            <img
+                                src="assets/images/project-dubai.png"
+                                alt="Dubai Prime Estates real estate website"
+                            >
+
+                            <span class="project-image-link">
+                                View Project ↗
+                            </span>
+
+                        </a>
+
+
+                        <div class="project-card-info">
+
+
+                            <div class="project-meta">
+
+                                <span>
+                                    02
+                                </span>
+
+                                <span>
+                                    Real Estate
+                                </span>
+
+                            </div>
+
+
+                            <h3>
+                                Dubai Prime Estates
+                            </h3>
+
+
+                            <p>
+                                A luxury real-estate website focused
+                                on modern property presentation,
+                                strong visual hierarchy and
+                                responsive layout.
+                            </p>
+
+
+                            <div class="project-tags">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+
+                            <div class="project-links">
+
+                                <a
+                                    href="https://github.com/mozhgan-dev/dubai-prime-estates"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    GitHub ↗
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- BEAUTY -->
+
+                    <article class="project-card">
+
+                        <a
+                            href="https://github.com/mozhgan-dev/toronto-beauty-studio"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-image"
+                        >
+
+                            <img
+                                src="assets/images/project-beauty.png"
+                                alt="Toronto Beauty Studio website"
+                            >
+
+                            <span class="project-image-link">
+                                View Project ↗
+                            </span>
+
+                        </a>
+
+
+                        <div class="project-card-info">
+
+
+                            <div class="project-meta">
+
+                                <span>
+                                    03
+                                </span>
+
+                                <span>
+                                    Beauty & Services
+                                </span>
+
+                            </div>
+
+
+                            <h3>
+                                Toronto Beauty Studio
+                            </h3>
+
+
+                            <p>
+                                A modern responsive beauty website
+                                designed to present services,
+                                appointments and brand identity
+                                through a polished interface.
+                            </p>
+
+
+                            <div class="project-tags">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+
+                            <div class="project-links">
+
+                                <a
+                                    href="https://github.com/mozhgan-dev/toronto-beauty-studio"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    GitHub ↗
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+
+                    <!-- COFFEE -->
+
+                    <article class="project-card project-wide">
+
+                        <a
+                            href="https://github.com/mozhgan-dev/coffee-montreal"
+                            target="_blank"
+                            rel="noopener noreferrer"
+                            class="project-image"
+                        >
+
+                            <img
+                                src="assets/images/project-coffee.png"
+                                alt="Coffee Montreal website"
+                            >
+
+                            <span class="project-image-link">
+                                View Project ↗
+                            </span>
+
+                        </a>
+
+
+                        <div class="project-card-info">
+
+
+                            <div class="project-meta">
+
+                                <span>
+                                    04
+                                </span>
+
+                                <span>
+                                    Hospitality
+                                </span>
+
+                            </div>
+
+
+                            <h3>
+                                Coffee Montreal
+                            </h3>
+
+
+                            <p>
+                                A responsive coffee-shop website
+                                focused on simple navigation,
+                                visual warmth and mobile usability.
+                            </p>
+
+
+                            <div class="project-tags">
+
+                                <span>HTML</span>
+                                <span>CSS</span>
+                                <span>JavaScript</span>
+
+                            </div>
+
+
+                            <div class="project-links">
+
+                                <a
+                                    href="https://github.com/mozhgan-dev/coffee-montreal"
+                                    target="_blank"
+                                    rel="noopener noreferrer"
+                                >
+                                    GitHub ↗
+                                </a>
+
+                            </div>
+
+                        </div>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             SKILLS
+        ========================================== -->
+
+        <section
+            class="section skills"
+            id="skills"
+        >
+
+            <div class="container skills-layout">
+
+
+                <div class="skills-intro">
+
+                    <p class="eyebrow">
+                        Skills & Tools
+                    </p>
+
+
+                    <h2>
+                        From structure
+                        to interaction.
+                    </h2>
+
+
+                    <p>
+                        I focus on creating clean,
+                        responsive and usable front-end
+                        experiences with a strong attention
+                        to detail.
+                    </p>
+
+                </div>
+
+
+                <div class="skills-list">
+
+
+                    <div class="skill-row">
+
+                        <span>01</span>
+
+                        <h3>HTML5</h3>
+
+                        <p>
+                            Semantic & accessible structure
+                        </p>
+
+                    </div>
+
+
+                    <div class="skill-row">
+
+                        <span>02</span>
+
+                        <h3>CSS3</h3>
+
+                        <p>
+                            Responsive layouts & modern UI
+                        </p>
+
+                    </div>
+
+
+                    <div class="skill-row">
+
+                        <span>03</span>
+
+                        <h3>JavaScript</h3>
+
+                        <p>
+                            DOM, interactions & application logic
+                        </p>
+
+                    </div>
+
+
+                    <div class="skill-row">
+
+                        <span>04</span>
+
+                        <h3>
+                            Responsive Design
+                        </h3>
+
+                        <p>
+                            Desktop, tablet & mobile experiences
+                        </p>
+
+                    </div>
+
+
+                    <div class="skill-row">
+
+                        <span>05</span>
+
+                        <h3>
+                            Git & GitHub
+                        </h3>
+
+                        <p>
+                            Version control & deployment
+                        </p>
+
+                    </div>
+
+
+                    <div class="skill-row learning">
+
+                        <span>06</span>
+
+                        <h3>
+                            TypeScript
+                        </h3>
+
+                        <p>
+                            Currently learning
+                        </p>
+
+                    </div>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
+             SERVICES
+        ========================================== -->
+
+        <section
+            class="section services"
+            id="services"
+        >
+
+            <div class="container">
+
+
+                <div class="section-heading">
+
+                    <div>
+
+                        <p class="eyebrow">
+                            What I Can Build
+                        </p>
+
+
+                        <h2>
+                            Practical front-end
+                            solutions.
+                        </h2>
+
+                    </div>
+
+
+                    <p>
+                        Websites designed for real businesses,
+                        services and digital experiences.
+                    </p>
+
+                </div>
+
+
+                <div class="services-grid">
+
+
+                    <article class="service-card">
+
+                        <span>
+                            01
+                        </span>
+
+
+                        <h3>
+                            Business Websites
+                        </h3>
+
+
+                        <p>
+                            Responsive websites for companies,
+                            studios, agencies and local businesses.
+                        </p>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <span>
+                            02
+                        </span>
+
+
+                        <h3>
+                            Landing Pages
+                        </h3>
+
+
+                        <p>
+                            Focused pages designed to present
+                            products, services or campaigns clearly.
+                        </p>
+
+                    </article>
+
+
+                    <article class="service-card">
+
+                        <span>
+                            03
+                        </span>
+
+
+                        <h3>
+                            Front-End Development
+                        </h3>
+
+
+                        <p>
+                            Modern interfaces built with HTML,
+                            CSS and JavaScript with attention
+                            to responsiveness and usability.
+                        </p>
+
+                    </article>
+
+                </div>
+
+            </div>
+
+        </section>
+
+
+        <!-- =========================================
              ABOUT
-        ================================================== -->
+        ========================================== -->
+
         <section
-            class="about"
+            class="section about"
             id="about"
         >
 
-            <div class="about-inner">
+            <div class="container about-layout">
 
 
-                <div class="about-number">
-                    01
-                </div>
+                <div>
 
-
-                <div class="about-copy">
-
-                    <p class="section-label">
-                        The NOVA Philosophy
+                    <p class="eyebrow">
+                        About Me
                     </p>
 
 
                     <h2>
-                        Designed for calmer,
-                        <span>
-                            better living.
-                        </span>
+                        Learning by building.
                     </h2>
-
-
-                    <p>
-                        NOVA is a fictional modern-living brand created
-                        as a front-end e-commerce portfolio project.
-                        The experience focuses on thoughtful products,
-                        natural materials, considered spaces and a
-                        calm digital shopping experience.
-                    </p>
-
-
-                    <p>
-                        Every product, price, business detail and
-                        transaction shown on this website is
-                        demonstration content.
-                    </p>
 
                 </div>
 
 
-                <div class="about-values">
+                <div class="about-content">
 
-                    <div>
-                        <strong>01</strong>
-                        <span>Timeless Design</span>
-                    </div>
+                    <p class="about-lead">
+                        I'm Mozhgan, a Front-End Developer
+                        focused on building modern and
+                        responsive web experiences.
+                    </p>
 
-                    <div>
-                        <strong>02</strong>
-                        <span>Natural Materials</span>
-                    </div>
 
-                    <div>
-                        <strong>03</strong>
-                        <span>Intentional Living</span>
-                    </div>
+                    <p>
+                        I enjoy turning ideas into clean,
+                        usable interfaces and improving my
+                        skills through practical projects.
+                    </p>
+
+
+                    <p>
+                        I'm currently learning TypeScript
+                        while preparing for professional
+                        front-end opportunities and
+                        freelance work.
+                    </p>
+
+
+                    <a
+                        href="https://github.com/mozhgan-dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="text-link"
+                    >
+                        Visit my GitHub ↗
+                    </a>
 
                 </div>
 
@@ -702,62 +901,56 @@
         </section>
 
 
-        <!-- =================================================
-             NEWSLETTER
-        ================================================== -->
-        <section class="newsletter">
+        <!-- =========================================
+             CONTACT
+        ========================================== -->
 
-            <div class="newsletter-inner">
+        <section
+            class="contact"
+            id="contact"
+        >
 
-
-                <div>
-
-                    <p class="section-label">
-                        Stay Inspired
-                    </p>
+            <div class="container contact-container">
 
 
-                    <h2>
-                        A quieter inbox.
-                        <span>
-                            Better ideas.
-                        </span>
-                    </h2>
+                <p class="eyebrow">
+                    Let's Work Together
+                </p>
 
 
-                    <p>
-                        Join NOVA for product inspiration,
-                        new collections and thoughtful interiors.
-                    </p>
+                <h2>
+                    Have a project
+                    or opportunity?
+                </h2>
+
+
+                <p>
+                    I'm open to junior front-end roles,
+                    web development opportunities and
+                    freelance projects.
+                </p>
+
+
+                <div class="contact-actions">
+
+                    <a
+                        href="mailto:YOUR-EMAIL@example.com"
+                        class="button button-light-large"
+                    >
+                        Send Me an Email ↗
+                    </a>
+
+
+                    <a
+                        href="https://github.com/mozhgan-dev"
+                        target="_blank"
+                        rel="noopener noreferrer"
+                        class="contact-github"
+                    >
+                        GitHub ↗
+                    </a>
 
                 </div>
-
-
-                <form
-                    class="newsletter-form"
-                    id="newsletterForm"
-                >
-
-                    <input
-                        type="email"
-                        id="newsletterEmail"
-                        placeholder="Your email address"
-                        required
-                    >
-
-
-                    <button type="submit">
-                        Subscribe
-                    </button>
-
-
-                    <p
-                        class="newsletter-message"
-                        id="newsletterMessage"
-                    >
-                    </p>
-
-                </form>
 
             </div>
 
@@ -766,97 +959,32 @@
     </main>
 
 
-    <!-- =====================================================
+    <!-- =========================================
          FOOTER
-    ====================================================== -->
-    <footer class="site-footer">
+    ========================================== -->
 
-        <div class="footer-main">
+    <footer class="footer">
 
-
-            <div class="footer-brand">
-
-                <img
-                    src="assets/images/logo.png"
-                    alt="NOVA Modern Living"
-                >
-
-                <p>
-                    Thoughtful objects for modern everyday life.
-                </p>
-
-            </div>
+        <div class="container footer-container">
 
 
-            <div class="footer-column">
+            <a
+                href="#home"
+                class="footer-logo"
+            >
+                MOZHGAN<span>.</span>
+            </a>
 
-                <h3>
-                    Shop
-                </h3>
-
-                <a href="#shop">
-                    All Products
-                </a>
-
-                <a href="#categories">
-                    Categories
-                </a>
-
-                <a href="#new-arrivals">
-                    New Arrivals
-                </a>
-
-            </div>
-
-
-            <div class="footer-column">
-
-                <h3>
-                    Company
-                </h3>
-
-                <a href="#about">
-                    About NOVA
-                </a>
-
-                <button
-                    id="adminButton"
-                    class="footer-button"
-                    type="button"
-                >
-                    Admin Demo
-                </button>
-
-            </div>
-
-
-            <div class="footer-column">
-
-                <h3>
-                    Portfolio Demo
-                </h3>
-
-                <p>
-                    Front-end e-commerce concept.
-                </p>
-
-                <p>
-                    No real payments are processed.
-                </p>
-
-            </div>
-
-        </div>
-
-
-        <div class="footer-bottom">
 
             <p>
-                © 2026 NOVA Modern Living.
+                Front-End Developer
             </p>
 
+
             <p>
-                Portfolio &amp; educational project.
+                ©
+                <span id="currentYear"></span>
+                Mozhgan
             </p>
 
         </div>
@@ -864,699 +992,6 @@
     </footer>
 
 
-    <!-- =====================================================
-         PAGE OVERLAY
-    ====================================================== -->
-    <div
-        class="page-overlay"
-        id="pageOverlay"
-    >
-    </div>
-
-
-    <!-- =====================================================
-         CART DRAWER
-    ====================================================== -->
-    <aside
-        class="side-drawer"
-        id="cartDrawer"
-        aria-label="Shopping bag"
-    >
-
-        <div class="drawer-header">
-
-            <div>
-
-                <p class="drawer-label">
-                    Your Selection
-                </p>
-
-                <h2>
-                    Shopping Bag
-                </h2>
-
-            </div>
-
-
-            <button
-                class="drawer-close"
-                id="cartClose"
-                aria-label="Close cart"
-                type="button"
-            >
-                ×
-            </button>
-
-        </div>
-
-
-        <div
-            class="drawer-items"
-            id="cartItems"
-        >
-        </div>
-
-
-        <div
-            class="empty-state"
-            id="cartEmpty"
-        >
-
-            <h3>
-                Your bag is empty.
-            </h3>
-
-            <p>
-                Add something beautiful to your space.
-            </p>
-
-            <button
-                id="continueShopping"
-                type="button"
-            >
-                Continue Shopping
-            </button>
-
-        </div>
-
-
-        <div
-            class="cart-footer"
-            id="cartFooter"
-        >
-
-            <div class="cart-total-row">
-
-                <span>
-                    Subtotal
-                </span>
-
-                <strong id="cartTotal">
-                    $0
-                </strong>
-
-            </div>
-
-
-            <p class="cart-note">
-                Shipping and taxes are calculated at checkout.
-            </p>
-
-
-            <button
-                class="primary-full-button"
-                id="checkoutButton"
-                type="button"
-            >
-                Proceed to Checkout
-            </button>
-
-        </div>
-
-    </aside>
-
-
-    <!-- =====================================================
-         WISHLIST DRAWER
-    ====================================================== -->
-    <aside
-        class="side-drawer"
-        id="wishlistDrawer"
-        aria-label="Wishlist"
-    >
-
-        <div class="drawer-header">
-
-            <div>
-
-                <p class="drawer-label">
-                    Saved Pieces
-                </p>
-
-                <h2>
-                    Wishlist
-                </h2>
-
-            </div>
-
-
-            <button
-                class="drawer-close"
-                id="wishlistClose"
-                aria-label="Close wishlist"
-                type="button"
-            >
-                ×
-            </button>
-
-        </div>
-
-
-        <div
-            class="drawer-items"
-            id="wishlistItems"
-        >
-        </div>
-
-
-        <div
-            class="empty-state"
-            id="wishlistEmpty"
-        >
-
-            <h3>
-                No saved pieces yet.
-            </h3>
-
-            <p>
-                Tap the heart on a product you love.
-            </p>
-
-        </div>
-
-    </aside>
-
-
-    <!-- =====================================================
-         PRODUCT QUICK VIEW
-    ====================================================== -->
-    <section
-        class="modal"
-        id="productModal"
-        aria-hidden="true"
-    >
-
-        <div class="modal-card product-modal-card">
-
-            <button
-                class="modal-close"
-                data-close-modal="productModal"
-                aria-label="Close product"
-                type="button"
-            >
-                ×
-            </button>
-
-
-            <div
-                class="quick-view"
-                id="quickViewContent"
-            >
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =====================================================
-         CHECKOUT MODAL
-    ====================================================== -->
-    <section
-        class="modal"
-        id="checkoutModal"
-        aria-hidden="true"
-    >
-
-        <div class="modal-card checkout-modal-card">
-
-            <button
-                class="modal-close"
-                data-close-modal="checkoutModal"
-                aria-label="Close checkout"
-                type="button"
-            >
-                ×
-            </button>
-
-
-            <!-- CHECKOUT VIEW -->
-            <div
-                class="checkout-view"
-                id="checkoutView"
-            >
-
-
-                <!-- CHECKOUT FORM -->
-                <div class="checkout-form-side">
-
-                    <p class="section-label">
-                        Demo Checkout
-                    </p>
-
-
-                    <h2>
-                        Complete your order
-                    </h2>
-
-
-                    <form id="checkoutForm">
-
-
-                        <div class="form-row">
-
-
-                            <div class="form-group">
-
-                                <label for="checkoutName">
-                                    Full Name
-                                </label>
-
-                                <input
-                                    id="checkoutName"
-                                    type="text"
-                                    placeholder="Your name"
-                                    required
-                                >
-
-                            </div>
-
-
-                            <div class="form-group">
-
-                                <label for="checkoutEmail">
-                                    Email
-                                </label>
-
-                                <input
-                                    id="checkoutEmail"
-                                    type="email"
-                                    placeholder="you@example.com"
-                                    required
-                                >
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="form-group">
-
-                            <label for="checkoutAddress">
-                                Shipping Address
-                            </label>
-
-                            <input
-                                id="checkoutAddress"
-                                type="text"
-                                placeholder="123 Example Street"
-                                required
-                            >
-
-                        </div>
-
-
-                        <div class="form-row">
-
-
-                            <div class="form-group">
-
-                                <label for="checkoutCity">
-                                    City
-                                </label>
-
-                                <input
-                                    id="checkoutCity"
-                                    type="text"
-                                    placeholder="Vancouver"
-                                    required
-                                >
-
-                            </div>
-
-
-                            <div class="form-group">
-
-                                <label for="checkoutPostal">
-                                    Postal / ZIP
-                                </label>
-
-                                <input
-                                    id="checkoutPostal"
-                                    type="text"
-                                    placeholder="A1A 1A1"
-                                    required
-                                >
-
-                            </div>
-
-                        </div>
-
-
-                        <!-- PAYMENT SIMULATION -->
-                        <fieldset class="payment-options">
-
-                            <legend>
-                                Payment Simulation
-                            </legend>
-
-
-                            <label class="payment-option">
-
-                                <input
-                                    type="radio"
-                                    name="payment"
-                                    value="card-demo"
-                                    checked
-                                >
-
-                                <span>
-                                    Demo Card Payment
-                                </span>
-
-                            </label>
-
-
-                            <label class="payment-option">
-
-                                <input
-                                    type="radio"
-                                    name="payment"
-                                    value="wallet-demo"
-                                >
-
-                                <span>
-                                    Digital Wallet Demo
-                                </span>
-
-                            </label>
-
-                        </fieldset>
-
-
-                        <div class="demo-payment-notice">
-
-                            <strong>
-                                Portfolio simulation
-                            </strong>
-
-                            <p>
-                                No real card number or financial
-                                information is requested or processed.
-                            </p>
-
-                        </div>
-
-
-                        <button
-                            type="submit"
-                            class="primary-full-button"
-                        >
-                            Place Demo Order
-                        </button>
-
-                    </form>
-
-                </div>
-
-
-                <!-- ORDER SUMMARY -->
-                <aside class="checkout-summary">
-
-                    <p class="section-label">
-                        Order Summary
-                    </p>
-
-
-                    <div
-                        id="checkoutItems"
-                        class="checkout-items"
-                    >
-                    </div>
-
-
-                    <div class="summary-line">
-
-                        <span>
-                            Subtotal
-                        </span>
-
-                        <span id="checkoutSubtotal">
-                            $0
-                        </span>
-
-                    </div>
-
-
-                    <div class="summary-line">
-
-                        <span>
-                            Shipping
-                        </span>
-
-                        <span id="checkoutShipping">
-                            $0
-                        </span>
-
-                    </div>
-
-
-                    <div class="summary-line summary-total">
-
-                        <strong>
-                            Total
-                        </strong>
-
-                        <strong id="checkoutTotal">
-                            $0
-                        </strong>
-
-                    </div>
-
-                </aside>
-
-            </div>
-
-
-            <!-- ORDER SUCCESS -->
-            <div
-                class="order-success"
-                id="orderSuccess"
-            >
-
-                <span class="success-mark">
-                    ✓
-                </span>
-
-
-                <p class="section-label">
-                    Order Confirmed
-                </p>
-
-
-                <h2>
-                    Thank you for shopping NOVA.
-                </h2>
-
-
-                <p>
-                    Your demo order has been successfully created.
-                    No payment was processed.
-                </p>
-
-
-                <p
-                    class="order-number"
-                    id="orderNumber"
-                >
-                </p>
-
-
-                <button
-                    class="primary-button"
-                    id="finishOrderButton"
-                    type="button"
-                >
-                    Continue Shopping
-                </button>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =====================================================
-         ADMIN DEMO MODAL
-    ====================================================== -->
-    <section
-        class="modal"
-        id="adminModal"
-        aria-hidden="true"
-    >
-
-        <div class="modal-card admin-modal-card">
-
-            <button
-                class="modal-close"
-                data-close-modal="adminModal"
-                aria-label="Close admin"
-                type="button"
-            >
-                ×
-            </button>
-
-
-            <div class="admin-layout">
-
-
-                <!-- ADD PRODUCT -->
-                <div>
-
-                    <p class="section-label">
-                        Front-end Demo
-                    </p>
-
-
-                    <h2>
-                        Product Admin
-                    </h2>
-
-
-                    <p class="admin-description">
-                        Products added here are stored only in this
-                        browser using localStorage.
-                    </p>
-
-
-                    <form id="adminForm">
-
-
-                        <div class="form-group">
-
-                            <label for="adminName">
-                                Product Name
-                            </label>
-
-                            <input
-                                id="adminName"
-                                type="text"
-                                required
-                            >
-
-                        </div>
-
-
-                        <div class="form-row">
-
-
-                            <div class="form-group">
-
-                                <label for="adminCategory">
-                                    Category
-                                </label>
-
-                                <select
-                                    id="adminCategory"
-                                    required
-                                >
-
-                                    <option value="Living">
-                                        Living
-                                    </option>
-
-                                    <option value="Dining">
-                                        Dining
-                                    </option>
-
-                                    <option value="Decor">
-                                        Decor
-                                    </option>
-
-                                    <option value="Lighting">
-                                        Lighting
-                                    </option>
-
-                                </select>
-
-                            </div>
-
-
-                            <div class="form-group">
-
-                                <label for="adminPrice">
-                                    Price
-                                </label>
-
-                                <input
-                                    id="adminPrice"
-                                    type="number"
-                                    min="1"
-                                    required
-                                >
-
-                            </div>
-
-                        </div>
-
-
-                        <div class="form-group">
-
-                            <label for="adminImage">
-                                Image Path
-                            </label>
-
-                            <input
-                                id="adminImage"
-                                type="text"
-                                placeholder="assets/images/example.png"
-                                required
-                            >
-
-                        </div>
-
-
-                        <button
-                            type="submit"
-                            class="primary-full-button"
-                        >
-                            Add Demo Product
-                        </button>
-
-                    </form>
-
-
-                    <button
-                        id="resetCatalogButton"
-                        class="secondary-full-button"
-                        type="button"
-                    >
-                        Reset Catalog
-                    </button>
-
-                </div>
-
-
-                <!-- CURRENT PRODUCTS -->
-                <div>
-
-                    <p class="section-label">
-                        Current Catalog
-                    </p>
-
-
-                    <div
-                        class="admin-products"
-                        id="adminProducts"
-                    >
-                    </div>
-
-                </div>
-
-            </div>
-
-        </div>
-
-    </section>
-
-
-    <!-- =====================================================
-         JAVASCRIPT
-         IMPORTANT:
-         JavaScript code itself does NOT go here.
-         Only this link goes here.
-    ====================================================== -->
     <script src="assets/js/script.js"></script>
 
 </body>
